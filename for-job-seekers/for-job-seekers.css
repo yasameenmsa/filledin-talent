@@ -1,0 +1,113 @@
+
+.job-seekers, .interview-tips , main {
+    background: rgb(246, 244, 238);
+    padding: 20px 0px 0px 20px ;
+}
+
+.main-section  h1{
+    background: rgb(246, 244, 238);
+    padding: 20px;
+}
+
+.questions {
+    font-size: 25px;
+    font-weight: 600;
+    padding-top: 20px;
+}
+
+.main-header {
+    font-size: 40px;
+    font-weight: 700;
+    padding: 20px 0;
+}
+
+.interview-tips ul, .star-technique-list {
+    padding-left: 40px;
+}
+
+.interview-tips ul li, .star-technique-list li {
+    line-height: 1.6;
+}
+
+.interview-tips p, .star-technique p {
+    line-height: 1.6;
+}
+
+.interview-tips ol {
+    padding-left: 40px;
+}
+
+.interview-tips ol li {
+    line-height: 1.6;
+}
+
+.interview {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 25px;
+}
+
+.main-section {
+    padding: 20px;
+    text-align: left;
+}
+
+
+.image-container {
+    width: 100%;
+    height: auto;
+    background-image: url("./jobsearch.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 300px;
+}
+
+.box-container {
+    width: 50%; /* Full width on smaller screens */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.box {
+    width: calc(50% - 5px); /* Two boxes per row, accounting for gap */
+    height: 80px;
+    font-weight: 400;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: none;
+}
+
+/* Media Queries for Responsive Design */
+
+/* For tablets and smaller screens */
+@media (max-width: 768px) {
+    .box-container {
+        width: 100%; /* Full width on smaller screens */
+    }
+
+    .box {
+        width: calc(50% - 5px); /* Two boxes per row */
+    }
+}
+
+/* For mobile devices */
+@media (max-width: 480px) {
+    .box {
+        width: 100%; /* One box per row on very small screens */
+    }
+}
